@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve a table or send a message to Kusina ni Zalvo in Bauan, Batangas.">
+    <title>Contact & Reservations </title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/jpeg" href="asset/icon.jpg">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand lp-brand" href="index.html" aria-label="Bantay Bayan home">
+      <img class="brand__lockup" src="asset/logo.png" alt="" width="150" height="70" decoding="async">
+    </a>
+
+           <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html" target="element" rel="noopener noreferrer">About</a></li>
+                    <li><a href="Service.html">Services</a></li>
+                    <li><a href="Menu.html">Menu</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+        <section class="section section-dark">
+            <div class="container contact-layout">
+                <section class="info-panel" aria-labelledby="visit">
+                    <h2 id="visit">Visit us</h2>
+
+                    <dl>
+                        <div class="info-item">
+                            <dt>Location</dt>
+                            <dd>Bauan, Batangas, Philippines</dd>
+                        </div>
+
+                        <div class="info-item">
+                            <dt>Phone</dt>
+                            <dd><a href="tel:+639123456789">+63 912 345 6789</a></dd>
+                        </div>
+
+                        <div class="info-item">
+                            <dt>Email</dt>
+                            <dd><a href="mailto:hello@kusinanizalvo.example">hello@kusinanizalvo.example</a></dd>
+                        </div>
+
+                        <div class="info-item">
+                            <dt>Opening hours</dt>
+                            <dd class="hours-grid">
+                                <span>Mon – Thu</span>
+                                <span>11:00 AM – 10:00 PM</span>
+                                <span>Fri – Sat</span>
+                                <span>11:00 AM – 12:00 AM</span>
+                                <span>Sunday</span>
+                                <span>10:00 AM – 9:00 PM</span>
+                            </dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <section class="form-card" id="reservation" aria-labelledby="reserve">
+                    <h2 id="reserve">Reserve a table</h2>
+
+                   <form action="mailto:hello@kusinanizalvo.example?subject=Message%20from%20the%20website" method="post" enctype="text/plain"
+                        onsubmit="event.preventDefault(); document.querySelector('.success-message').showModal();">
+                        
+                        <div class="form-row three">
+                            <div class="field">
+                                <label for="r-date">Date</label>
+                                <input id="r-date" name="date" type="date" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="r-time">Time</label>
+                                <select id="r-time" name="time" required>
+                                    <option value="" disabled selected>Select time</option>
+                                    <option>11:00 AM</option>
+                                    <option>12:00 PM</option>
+                                    <option>1:00 PM</option>
+                                    <option>2:00 PM</option>
+                                    <option>3:00 PM</option>
+                                    <option>4:00 PM</option>
+                                    <option>5:00 PM</option>
+                                    <option>6:00 PM</option>
+                                    <option>7:00 PM</option>
+                                    <option>8:00 PM</option>
+                                    <option>9:00 PM</option>
+                                </select>
+                            </div>
+
+                            <div class="field">
+                                <label for="r-guests">Guests</label>
+                                <select id="r-guests" name="guests" required>
+                                    <option value="" disabled selected>Select guests</option>
+                                    <option>1 guest</option>
+                                    <option>2 guests</option>
+                                    <option>3 guests</option>
+                                    <option>4 guests</option>
+                                    <option>5 guests</option>
+                                    <option>6 guests</option>
+                                    <option>7 guests</option>
+                                    <option>8 guests</option>
+                                    <option>9 guests</option>
+                                    <option>10 guests</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="r-name">Full name</label>
+                                <input id="r-name" name="name" type="text" autocomplete="name" minlength="2" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="r-phone">Phone</label>
+                                <input id="r-phone" name="phone" type="tel" autocomplete="tel" pattern="[+]?[0-9\s()\-]{7,}" title="Use digits only, like +63 912 345 6789" placeholder="+63 9XX XXX XXXX" required>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="r-email">Email</label>
+                            <input id="r-email" name="email" type="email" autocomplete="email" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="r-requests">Special requests (optional)</label>
+                            <textarea id="r-requests" name="requests" placeholder="Birthday, allergies, seating preference..."></textarea>
+                        </div>
+
+
+                        <button class="gold-btn" type="submit">Request reservation</button>
+                          <dialog class="success-message">
+                            <h3>Request Sent!</h3>
+                            <p>Thank you for Request. We appreciate.</p>
+
+                            <button type="button" onclick="document.querySelector('.success-message').close()">
+                                Close
+                            </button>
+
+                    </form>
+                </section>
+            </div>
+        </section>
+
+        <section class="section section-tint">
+            <div class="container">
+                <div class="form-card message-card">
+                    <h2 id="send">Send a message</h2>
+
+                    <form action="mailto:hello@kusinanizalvo.example?subject=Message%20from%20the%20website" method="post" enctype="text/plain"
+                    onsubmit="event.preventDefault(); document.querySelector('.success-message').showModal();">
+                        
+                    <div class="form-row">
+                            <div class="field">
+                                <label for="name">Full name</label>
+                                <input id="name" name="name" type="text" autocomplete="name" minlength="2" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="email">Email</label>
+                                <input id="email" name="email" type="email" autocomplete="email" required>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="topic">Topic</label>
+                            <select id="topic" name="topic">
+                                <option>General question</option>
+                                <option>Private event</option>
+                                <option>Feedback</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" minlength="10" placeholder="Tell us how we can help." required></textarea>
+                        </div>
+
+                       <button class="gold-btn" type="submit">Send message</button>
+                        <dialog class="success-message">
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for contacting us. We appreciate your message.</p>
+                            <button type="button" onclick="document.querySelector('.success-message').close()">
+                                Close
+                            </button>
+                        </dialog>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-dark">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>We are in Bauan, Batangas</h2>
+                    <p>Come by for a meal or get in touch before your visit.</p>
+                </div>
+
+                <div class="map-frame">
+                    <iframe title="Map showing Kusina ni Zalvo in Bauan, Batangas" loading="lazy" src="https://www.google.com/maps?q=Bauan,+Batangas,+Philippines&amp;output=embed"></iframe>
+                </div>
+
+                <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bauan,+Batangas,+Philippines" target="_blank" rel="noopener">Open in Google Maps</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
